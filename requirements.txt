@@ -1,0 +1,7 @@
+# RVC engine (Applio 3.7.2) – torch, librosa, faiss, transformers, edge-tts, sounddevice …
+-r third_party/Applio/requirements-engine.txt
+
+# GUI + extras
+PySide6>=6.7
+uroman>=1.3
+pytest>=8
